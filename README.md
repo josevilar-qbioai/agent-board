@@ -2,6 +2,10 @@
 
 <sub>QMetrika Labs · paquete/plugin: `agent-board`</sub>
 
+> **Estado (28/12/2026).** Este repositorio se mantiene como **trabajo realizado y herramienta
+> interna**. No se desarrolla como producto ni se ofrece soporte. El código sigue publicado y es
+> utilizable con licencia MIT.
+
 **Un plano de supervisión en tiempo real para agentes autónomos.** Un **tablero
 Kanban en vivo** donde cada agente es una tarjeta que avanza por columnas, con una
 **puerta de aprobación humana** sobre cualquier operación con efectos secundarios.
@@ -480,7 +484,7 @@ auditoría local. Para consolidar el conocimiento sin acoplar las unidades:
    ```
 
 Cada unidad mantiene su autonomía y su prueba de integridad; la organización obtiene la
-vista agregada del juicio humano (el *moat* del Capital de Tokens) y un único dataset de
+vista agregada del juicio humano y un único dataset de
 evals de toda la flota.
 
 > El central es una **colección de cadenas por unidad** (re-verificables), no una cadena

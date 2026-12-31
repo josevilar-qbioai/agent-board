@@ -172,7 +172,7 @@ se mantiene: el Analista explora, el Reviewer verifica.
 | (energy.py)        | vacunas existentes | (Pfizer y Moderna)     | CON EFECTOS        |                    |
 |                    |                    |                        | — ejecuta beam     |                    |
 | Tabla de uso de    | Beam search con    | Protegido por          | search, requiere   |                    |
-| codones (humano)   | MFE integrado      | patente P202630522     | gate humano para   |                    |
+| codones (humano)   | MFE integrado      | sin publicar           | gate humano para   |                    |
 |                    |--------------------+                        | resultados finales +--------------------+
 |                    | 6. RECURSOS        |                        | 3. CANALES         |                    |
 |                    |                    |                        |                    |                    |
@@ -200,8 +200,8 @@ se mantiene: el Analista explora, el Reviewer verifica.
 Este agente no tiene equivalente en Robin porque Robin opera en drug repurposing
 (identificar compuestos existentes), no en diseño de secuencias. Esto posiciona
 a Agent-Board como más ambicioso: no solo descubre, sino que **diseña**.
-El optimizador dual (greedy + beam search) es propiedad intelectual protegida
-por P202630522.
+El optimizador dual (greedy + beam search) no es público: se mantiene sin
+publicar como secreto industrial.
 
 ---
 
